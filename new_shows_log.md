@@ -4,6 +4,29 @@ Each run prepends newly-detected shows here. Most recent at top.
 
 ---
 
+## 2026-12-01 — 16 new show(s)
+
+**Union Stage Presents**
+- Candlelight A Tribute To Taylor Swift — https://www.unionstagepresents.com/shows/candlelight-a-tribute-to-taylor-swift-27-dec
+- Candlelight The Best Of Hans Zimmer — https://www.unionstagepresents.com/shows/candlelight-the-best-of-hans-zimmer-27-dec
+- Dan Deacon — https://www.unionstagepresents.com/shows/dan-deacon-31-dec
+- Dayshift — https://www.unionstagepresents.com/shows/dayshift-02-jan
+- Freestyle Dansfit — https://www.unionstagepresents.com/shows/freestyle-dansfit-02-jan
+- Just Tat Em — https://www.unionstagepresents.com/shows/just-tat-em-18-dec
+- Promiscuous Nye 2000S Club Bangers Party — https://www.unionstagepresents.com/shows/promiscuous-nye-2000s-club-bangers-party-31-dec
+- Reggae Fest D C New Year S Eve All Black Affair — https://www.unionstagepresents.com/shows/reggae-fest-d-c-new-year-s-eve-all-black-affair-31-dec
+- Sammy Obeid 18 Dec 3B442 — https://www.unionstagepresents.com/shows/sammy-obeid-18-dec-3b442
+- Soire For Your Entertainment — https://www.unionstagepresents.com/shows/soire-for-your-entertainment-17-dec
+- The Rocknoceros New Year S Eve Ball 31 Dec 08898 — https://www.unionstagepresents.com/shows/the-rocknoceros-new-year-s-eve-ball-31-dec-08898
+- The Rocknoceros New Year S Eve Ball 31 Dec Dcbd0 — https://www.unionstagepresents.com/shows/the-rocknoceros-new-year-s-eve-ball-31-dec-dcbd0
+- Ultimate 80 S Nye Dance Party With Dj D 31 Dec A1228 — https://www.unionstagepresents.com/shows/ultimate-80-s-nye-dance-party-with-dj-d-31-dec-a1228
+
+**Songbyrd Music House**
+- Bloiters Single Release Show — https://songbyrddc.com/event/bloiters-single-release-show/
+- Shaolin Jazz Can I Kick It Ft Batman Returns — https://songbyrddc.com/event/shaolin-jazz-can-i-kick-it-ft-batman-returns/
+- The Rb Club Discusses The Legacy Of Ohio Rb — https://songbyrddc.com/event/the-rb-club-discusses-the-legacy-of-ohio-rb/
+
+---
 ## 2026-11-25 — 7 new show(s)
 
 **Black Cat**
