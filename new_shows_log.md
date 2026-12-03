@@ -4,6 +4,52 @@ Each run prepends newly-detected shows here. Most recent at top.
 
 ---
 
+## 2026-12-03 — 35 new show(s)
+
+**Black Cat**
+- The Slackers — https://www.blackcatdc.com/shows/the-slackers.html
+
+**IMP (9:30 Club / Anthem / Lincoln / Merriweather)**
+- A Fest Called Soul 2 Day Pass — https://impconcerts.com/event/a-fest-called-soul-2-day-pass/
+- A Flock Of Seagulls — https://impconcerts.com/event/a-flock-of-seagulls/
+- Adam Ray And Andrew Santino — https://impconcerts.com/event/adam-ray-and-andrew-santino/
+- Annie 45Th Anniversary Screening — https://impconcerts.com/event/annie-45th-anniversary-screening/
+- Beach Weather — https://impconcerts.com/event/beach-weather/
+- Elbow Asleep In The Back 25Th Anniversary Tour — https://impconcerts.com/event/elbow-asleep-in-the-back-25th-anniversary-tour/
+- Fat Dog — https://impconcerts.com/event/fat-dog/
+- Forrest Nolan Indie Movie Soundtrack Live — https://impconcerts.com/event/forrest-nolan-indie-movie-soundtrack-live/
+- Haute Freddy — https://impconcerts.com/event/haute-freddy/
+- Hoochie Daddy Onesie Party — https://impconcerts.com/event/hoochie-daddy-onesie-party/
+- Ismo Live — https://impconcerts.com/event/ismo-live/
+- Jacob Banks — https://impconcerts.com/event/jacob-banks/
+- Kosupure — https://impconcerts.com/event/kosupure/
+- Natanya More Attitude Tour — https://impconcerts.com/event/natanya-more-attitude-tour/
+- O A R And Friends Presents Thesaurus Rex — https://impconcerts.com/event/o-a-r-and-friends-presents-thesaurus-rex/
+- Slayyyter Wort Man In The World Tour — https://impconcerts.com/event/slayyyter-wort-man-in-the-world-tour/
+- So Fetch — https://impconcerts.com/event/so-fetch/
+- Szn4 I Fear Tour — https://impconcerts.com/event/szn4-i-fear-tour/
+- The Backfires — https://impconcerts.com/event/the-backfires/
+- V Street Holiday Market — https://impconcerts.com/event/v-street-holiday-market/
+- Yoke Lore Kisses Fists Tour — https://impconcerts.com/event/yoke-lore-kisses-fists-tour/
+
+**Union Stage Presents**
+- Band Battle Prelims — https://www.unionstagepresents.com/shows/band-battle-prelims-02-jan
+- Band Battle Prelims — https://www.unionstagepresents.com/shows/band-battle-prelims-03-jan
+- Detournai — https://www.unionstagepresents.com/shows/detournai-07-jan
+- Free Jam Band And Cheap Beer Night Ft Blue Breeze — https://www.unionstagepresents.com/shows/free-jam-band-and-cheap-beer-night-ft-blue-breeze-02-jan
+- Pop Princess An Adela Inspired Dance Party — https://www.unionstagepresents.com/shows/pop-princess-an-adela-inspired-dance-party-02-jan
+- School Of Rock — https://www.unionstagepresents.com/shows/school-of-rock-05-dec
+
+**Songbyrd Music House**
+- Andrea Bejar — https://songbyrddc.com/event/andrea-bejar/
+- Gotts Street Park Presents Somewhere Here Tour 2027 Usa — https://songbyrddc.com/event/gotts-street-park-presents-somewhere-here-tour-2027-usa/
+- New Years Eve W The Jerrymanders Grateful Dead Tribute — https://songbyrddc.com/event/new-years-eve-w-the-jerrymanders-grateful-dead-tribute/
+- Poison Ruin 2 — https://songbyrddc.com/event/poison-ruin-2/
+- Sapphic Dance Party — https://songbyrddc.com/event/sapphic-dance-party/
+- Songbyrd Music Trivia Night New Year Edition — https://songbyrddc.com/event/songbyrd-music-trivia-night-new-year-edition/
+- Sorcha Richardson — https://songbyrddc.com/event/sorcha-richardson/
+
+---
 ## 2026-12-01 — 16 new show(s)
 
 **Union Stage Presents**
