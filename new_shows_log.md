@@ -4,6 +4,25 @@ Each run prepends newly-detected shows here. Most recent at top.
 
 ---
 
+## 2026-12-04 — 10 new show(s)
+
+**IMP (9:30 Club / Anthem / Lincoln / Merriweather)**
+- Lennon Stella — https://impconcerts.com/event/lennon-stella/
+- Michelle Zauner Thank You For Your Suffering — https://impconcerts.com/event/michelle-zauner-thank-you-for-your-suffering/
+
+**Union Stage Presents**
+- House Of Heavy Nu Metal Metalcore Dj Night — https://www.unionstagepresents.com/shows/house-of-heavy-nu-metal-metalcore-dj-night-08-jan
+- Jovi Greene — https://www.unionstagepresents.com/shows/jovi-greene-30-dec
+- Majah Hype — https://www.unionstagepresents.com/shows/majah-hype-08-jan
+- Parklife 80 S Holiday Dance Party — https://www.unionstagepresents.com/shows/parklife-80-s-holiday-dance-party-17-dec
+- The First Ever Micro Santa Clausterf Featuring Todd Wright Scott Simons And Friends In The Round — https://www.unionstagepresents.com/shows/the-first-ever-micro-santa-clausterf-featuring-todd-wright-scott-simons-and-friends-in-the-round-21-dec
+- The Tone Rangers Stampede Again — https://www.unionstagepresents.com/shows/the-tone-rangers-stampede-again-08-jan
+
+**Songbyrd Music House**
+- Denitia Texas Angel 2027 Tour — https://songbyrddc.com/event/denitia-texas-angel-2027-tour/
+- Kumo 99 Up For Air Tour — https://songbyrddc.com/event/kumo-99-up-for-air-tour/
+
+---
 ## 2026-12-03 — 35 new show(s)
 
 **Black Cat**
