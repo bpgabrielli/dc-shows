@@ -4,6 +4,38 @@ Each run prepends newly-detected shows here. Most recent at top.
 
 ---
 
+## 2026-12-08 — 21 new show(s)
+
+**Black Cat**
+- Piss — https://www.blackcatdc.com/shows/piss.html
+- Son Rompe Pera — https://www.blackcatdc.com/shows/son-rompe-pera.html
+
+**IMP (9:30 Club / Anthem / Lincoln / Merriweather)**
+- Colbie Caillat Coco 20Th Anniversary Tour — https://impconcerts.com/event/colbie-caillat-coco-20th-anniversary-tour/
+- Crowded House — https://impconcerts.com/event/crowded-house/
+- David Kushner World Tour — https://impconcerts.com/event/david-kushner-world-tour/
+- Third Eye Blind 311 — https://impconcerts.com/event/third-eye-blind-311/
+
+**Union Stage Presents**
+- Aura Grey Jem Wilde Veronique Vivian Grey — https://www.unionstagepresents.com/shows/aura-grey-jem-wilde-veronique-vivian-grey-10-jan
+- Bachelor Boys Band Showcase — https://www.unionstagepresents.com/shows/bachelor-boys-band-showcase-11-jan
+- Band Battle Prelims — https://www.unionstagepresents.com/shows/band-battle-prelims-10-jan
+- Dc Moth Storyslam Signs — https://www.unionstagepresents.com/shows/dc-moth-storyslam-signs-11-jan
+- Don Grayer Me Later — https://www.unionstagepresents.com/shows/don-grayer-me-later-09-jan
+- Gnoss — https://www.unionstagepresents.com/shows/gnoss-12-jan
+- Kiwi Jr — https://www.unionstagepresents.com/shows/kiwi-jr-09-jan
+- Kpop Club Night With Dj Nari — https://www.unionstagepresents.com/shows/kpop-club-night-with-dj-nari-09-jan
+- Maui The Writer For The Lovers — https://www.unionstagepresents.com/shows/maui-the-writer-for-the-lovers-10-jan
+- Michael Clem Friends — https://www.unionstagepresents.com/shows/michael-clem-friends-09-jan
+- Soil Soul — https://www.unionstagepresents.com/shows/soil-soul-07-jan
+- The Bluestones Exit 245 — https://www.unionstagepresents.com/shows/the-bluestones-exit-245-13-jan
+- The Rock And Roll Playhouse Plays Music Of Grateful Dead For Kids More Ft Better Off Dead — https://www.unionstagepresents.com/shows/the-rock-and-roll-playhouse-plays-music-of-grateful-dead-for-kids-more-ft-better-off-dead-09-jan
+
+**Songbyrd Music House**
+- Quality Demand Tour Ft Goodfellas — https://songbyrddc.com/event/quality-demand-tour-ft-goodfellas/
+- Sparrows — https://songbyrddc.com/event/sparrows/
+
+---
 ## 2026-12-04 — 10 new show(s)
 
 **IMP (9:30 Club / Anthem / Lincoln / Merriweather)**
