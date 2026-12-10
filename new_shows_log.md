@@ -4,6 +4,41 @@ Each run prepends newly-detected shows here. Most recent at top.
 
 ---
 
+## 2026-12-10 — 26 new show(s)
+
+**IMP (9:30 Club / Anthem / Lincoln / Merriweather)**
+- A Conversation With Pete Buttigieg — https://impconcerts.com/event/a-conversation-with-pete-buttigieg/
+- A Fest Called Soul Saturday Only — https://impconcerts.com/event/a-fest-called-soul-saturday-only/
+- A Fest Called Soul Sunday Only — https://impconcerts.com/event/a-fest-called-soul-sunday-only/
+- Chuwi Libertad World Tour — https://impconcerts.com/event/chuwi-libertad-world-tour/
+- Cowboy Hunters America Takeover — https://impconcerts.com/event/cowboy-hunters-america-takeover/
+- Hippie Sabotage High Off Revolution Tour 2027 — https://impconcerts.com/event/hippie-sabotage-high-off-revolution-tour-2027/
+- Hurray For The Riff Raff — https://impconcerts.com/event/hurray-for-the-riff-raff/
+- Madness — https://impconcerts.com/event/madness/
+- Steel Pulse Reggae Against Racism Tour — https://impconcerts.com/event/steel-pulse-reggae-against-racism-tour/
+- The Hellp — https://impconcerts.com/event/the-hellp/
+
+**Union Stage Presents**
+- American Nomad — https://www.unionstagepresents.com/shows/american-nomad-15-jan
+- Band Battle Prelims — https://www.unionstagepresents.com/shows/band-battle-prelims-14-jan
+- Bingo Loco — https://www.unionstagepresents.com/shows/bingo-loco-15-jan
+- Bingo Loco 15 Jan D398C — https://www.unionstagepresents.com/shows/bingo-loco-15-jan-d398c
+- Heather Mae And Nini Camps — https://www.unionstagepresents.com/shows/heather-mae-and-nini-camps-16-jan
+- Jack Wharff Band — https://www.unionstagepresents.com/shows/jack-wharff-band-15-jan
+- Sparklmami — https://www.unionstagepresents.com/shows/sparklmami-13-jan
+- Tender Misfit — https://www.unionstagepresents.com/shows/tender-misfit-14-jan
+- The Best Night Ever With Mouse Jones Dc — https://www.unionstagepresents.com/shows/the-best-night-ever-with-mouse-jones-dc-14-jan
+
+**Songbyrd Music House**
+- Bay Ledges 2 — https://songbyrddc.com/event/bay-ledges-2/
+- Cleo Reed When The Sun Goes Down Tour — https://songbyrddc.com/event/cleo-reed-when-the-sun-goes-down-tour/
+- Delicate Steve 3 — https://songbyrddc.com/event/delicate-steve-3/
+- Gatta Morta — https://songbyrddc.com/event/gatta-morta/
+- Gyedu Blay Ambolley — https://songbyrddc.com/event/gyedu-blay-ambolley/
+- Quail The Macclenny Tour — https://songbyrddc.com/event/quail-the-macclenny-tour/
+- Stop Light Observations — https://songbyrddc.com/event/stop-light-observations/
+
+---
 ## 2026-12-08 — 21 new show(s)
 
 **Black Cat**
