@@ -4,6 +4,32 @@ Each run prepends newly-detected shows here. Most recent at top.
 
 ---
 
+## 2026-12-12 — 17 new show(s)
+
+**Black Cat**
+- Guitar Wolf — https://www.blackcatdc.com/shows/guitar-wolf.html
+- Heated Rivalry — https://www.blackcatdc.com/shows/heated-rivalry.html
+
+**IMP (9:30 Club / Anthem / Lincoln / Merriweather)**
+- An Evening With Yo La Tengo — https://impconcerts.com/event/an-evening-with-yo-la-tengo/
+- Eli Rallo I Hope Eden Reads This — https://impconcerts.com/event/eli-rallo-i-hope-eden-reads-this/
+- Rene Vaca Live — https://impconcerts.com/event/rene-vaca-live/
+- The Body Ball — https://impconcerts.com/event/the-body-ball/
+- Updating — https://impconcerts.com/event/updating/
+
+**Union Stage Presents**
+- Emo Night Karaoke 16 Jan A0C7D — https://www.unionstagepresents.com/shows/emo-night-karaoke-16-jan-a0c7d
+- Fever Presents Neon Moves By The Blackouts A Light Dance Show Journey With 2000S Hits — https://www.unionstagepresents.com/shows/fever-presents-neon-moves-by-the-blackouts-a-light-dance-show-journey-with-2000s-hits-16-jan
+- Fever Presents Neon Moves By The Blackouts A Light Dance Show Journey With 2000S Hits 16 Jan 737057 — https://www.unionstagepresents.com/shows/fever-presents-neon-moves-by-the-blackouts-a-light-dance-show-journey-with-2000s-hits-16-jan-737057
+- Fever Presents Neon Moves By The Blackouts A Light Dance Show Journey With 2000S Hits — https://www.unionstagepresents.com/shows/fever-presents-neon-moves-by-the-blackouts-a-light-dance-show-journey-with-2000s-hits-17-jan
+- Fever Presents Neon Moves By The Blackouts A Light Dance Show Journey With 2000S Hits 17 Jan 98D96 — https://www.unionstagepresents.com/shows/fever-presents-neon-moves-by-the-blackouts-a-light-dance-show-journey-with-2000s-hits-17-jan-98d96
+- Great Northern Out Of Dc A Tribute To The Greatful Dead — https://www.unionstagepresents.com/shows/great-northern-out-of-dc-a-tribute-to-the-greatful-dead-16-jan
+- Local Scene Showcase Feat Bella Pam Liam Keen Sidewinder — https://www.unionstagepresents.com/shows/local-scene-showcase-feat-bella-pam-liam-keen-sidewinder-30-dec
+- The Jury Experience The Killer Ai Will Washington Dc Deliver Justice — https://www.unionstagepresents.com/shows/the-jury-experience-the-killer-ai-will-washington-dc-deliver-justice-17-jan
+- The Jury Experience The Killer Ai Will Washington Dc Deliver Justice 17 Jan 674325 — https://www.unionstagepresents.com/shows/the-jury-experience-the-killer-ai-will-washington-dc-deliver-justice-17-jan-674325
+- The Silent Critics — https://www.unionstagepresents.com/shows/the-silent-critics-16-jan
+
+---
 ## 2026-12-10 — 26 new show(s)
 
 **IMP (9:30 Club / Anthem / Lincoln / Merriweather)**
