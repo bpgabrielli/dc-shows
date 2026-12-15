@@ -4,6 +4,34 @@ Each run prepends newly-detected shows here. Most recent at top.
 
 ---
 
+## 2026-12-15 — 19 new show(s)
+
+**IMP (9:30 Club / Anthem / Lincoln / Merriweather)**
+- Ed Maverick Saery Tour — https://impconcerts.com/event/ed-maverick-saery-tour/
+- Gwenifer Raymond — https://impconcerts.com/event/gwenifer-raymond/
+
+**Union Stage Presents**
+- An Evening With Battle Mountain And Guests 17 Jan D9Fd8 — https://www.unionstagepresents.com/shows/an-evening-with-battle-mountain-and-guests-17-jan-d9fd8
+- An Evening With Don Ross Julie Malia — https://www.unionstagepresents.com/shows/an-evening-with-don-ross-julie-malia-06-nov
+- Anna Von Hausswolff — https://www.unionstagepresents.com/shows/anna-von-hausswolff-21-jan
+- Factory Reset — https://www.unionstagepresents.com/shows/factory-reset-17-jan
+- Ibibio Sound Machine — https://www.unionstagepresents.com/shows/ibibio-sound-machine-18-jan
+- Katzpascale — https://www.unionstagepresents.com/shows/katzpascale-22-jan
+- Kur — https://www.unionstagepresents.com/shows/kur-17-jan
+- Leon Iii Candy Cigarettes Record Release — https://www.unionstagepresents.com/shows/leon-iii-candy-cigarettes-record-release-22-jan
+- Let Freedom Ring — https://www.unionstagepresents.com/shows/let-freedom-ring-18-jan
+- Local Frequency With Scarlet Kiss And Perfect Blue — https://www.unionstagepresents.com/shows/local-frequency-with-scarlet-kiss-and-perfect-blue-06-jan
+- Po Up Live Game Show — https://www.unionstagepresents.com/shows/po-up-live-game-show-21-jan
+- Reggaeton Y 2000S Perreo Classics Y2K All Night — https://www.unionstagepresents.com/shows/reggaeton-y-2000s-perreo-classics-y2k-all-night-22-jan
+- Ruth B — https://www.unionstagepresents.com/shows/ruth-b-22-jan
+- The Bobby Kyle Band With Special Guest Linwood Taylor A True Blues Review — https://www.unionstagepresents.com/shows/the-bobby-kyle-band-with-special-guest-linwood-taylor-a-true-blues-review-19-jan
+
+**Songbyrd Music House**
+- On Trial Public Servants Ep Release Show — https://songbyrddc.com/event/on-trial-public-servants-ep-release-show/
+- Orca Shed Tour — https://songbyrddc.com/event/orca-shed-tour/
+- School Of Rock Presents A Tribute To David Bowie — https://songbyrddc.com/event/school-of-rock-presents-a-tribute-to-david-bowie/
+
+---
 ## 2026-12-12 — 17 new show(s)
 
 **Black Cat**
