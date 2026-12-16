@@ -4,6 +4,30 @@ Each run prepends newly-detected shows here. Most recent at top.
 
 ---
 
+## 2026-12-16 — 15 new show(s)
+
+**IMP (9:30 Club / Anthem / Lincoln / Merriweather)**
+- A Heartwell Ending — https://impconcerts.com/event/a-heartwell-ending/
+- Bon Entendeur — https://impconcerts.com/event/bon-entendeur/
+- Dahi Presents Black Boy Alternative Tour — https://impconcerts.com/event/dahi-presents-black-boy-alternative-tour/
+- Jigitz X Oskar Med K — https://impconcerts.com/event/jigitz-x-oskar-med-k/
+- Lettuce Fresh Produce Tour — https://impconcerts.com/event/lettuce-fresh-produce-tour/
+- Rehash — https://impconcerts.com/event/rehash/
+- Super Diamond The Neil Diamond Tribute — https://impconcerts.com/event/super-diamond-the-neil-diamond-tribute/
+- The Green Titles Tour 2027 — https://impconcerts.com/event/the-green-titles-tour-2027/
+
+**Union Stage Presents**
+- Local Scene Showcase Feat Jerrystar We Are The Dirt Tbd — https://www.unionstagepresents.com/shows/local-scene-showcase-feat-jerrystar-we-are-the-dirt-tbd-26-dec
+- The Jury Experience The Deadly Boat Ride Will Washington Dc Deliver Justice — https://www.unionstagepresents.com/shows/the-jury-experience-the-deadly-boat-ride-will-washington-dc-deliver-justice-23-jan
+- The Jury Experience The Deadly Boat Ride Will Washington Dc Deliver Justice 23 Jan 4A7E2 — https://www.unionstagepresents.com/shows/the-jury-experience-the-deadly-boat-ride-will-washington-dc-deliver-justice-23-jan-4a7e2
+
+**Songbyrd Music House**
+- Jimetta Rose Mettasun Tour — https://songbyrddc.com/event/jimetta-rose-mettasun-tour/
+- Kami Kehoe Love Is A Weapon Tour 2027 — https://songbyrddc.com/event/kami-kehoe-love-is-a-weapon-tour-2027/
+- Melting Virgo Single Release Show — https://songbyrddc.com/event/melting-virgo-single-release-show/
+- Niko Rubio Late Night Swim Tour — https://songbyrddc.com/event/niko-rubio-late-night-swim-tour/
+
+---
 ## 2026-12-15 — 19 new show(s)
 
 **IMP (9:30 Club / Anthem / Lincoln / Merriweather)**
