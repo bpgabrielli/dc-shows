@@ -4,6 +4,23 @@ Each run prepends newly-detected shows here. Most recent at top.
 
 ---
 
+## 2026-12-18 — 8 new show(s)
+
+**Black Cat**
+- Mike — https://www.blackcatdc.com/shows/mike.html
+
+**IMP (9:30 Club / Anthem / Lincoln / Merriweather)**
+- A Conversation With Pete Buttigieg 2 — https://impconcerts.com/event/a-conversation-with-pete-buttigieg-2/
+- Third Eye Blind Vip Upgrade Experience No Ticket Included — https://impconcerts.com/event/third-eye-blind-vip-upgrade-experience-no-ticket-included/
+
+**Union Stage Presents**
+- Kds — https://www.unionstagepresents.com/shows/kds-20-jan
+- Lovesick Loner Car Ep Release Show — https://www.unionstagepresents.com/shows/lovesick-loner-car-ep-release-show-23-jan
+- School S Out With Rocknoceros — https://www.unionstagepresents.com/shows/school-s-out-with-rocknoceros-18-jan
+- Siamese Dreamers — https://www.unionstagepresents.com/shows/siamese-dreamers-23-jan
+- The Womack Sisters — https://www.unionstagepresents.com/shows/the-womack-sisters-23-jan
+
+---
 ## 2026-12-16 — 15 new show(s)
 
 **IMP (9:30 Club / Anthem / Lincoln / Merriweather)**
