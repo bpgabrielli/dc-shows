@@ -4,6 +4,43 @@ Each run prepends newly-detected shows here. Most recent at top.
 
 ---
 
+## 2026-12-21 — 30 new show(s)
+
+**IMP (9:30 Club / Anthem / Lincoln / Merriweather)**
+- Atlanta Vibe At Dc Flight — https://impconcerts.com/event/atlanta-vibe-at-dc-flight/
+- Columbus Fury At Dc Flight — https://impconcerts.com/event/columbus-fury-at-dc-flight/
+- Columbus Fury At Dc Flight 2 — https://impconcerts.com/event/columbus-fury-at-dc-flight-2/
+- Dallas Pulse At Dc Flight — https://impconcerts.com/event/dallas-pulse-at-dc-flight/
+- Grand Rapids Rise At Dc Flight — https://impconcerts.com/event/grand-rapids-rise-at-dc-flight/
+- Indy Ignite At Dc Flight — https://impconcerts.com/event/indy-ignite-at-dc-flight/
+- Los Angeles Thunder At Dc Flight — https://impconcerts.com/event/los-angeles-thunder-at-dc-flight/
+- Minnesota Forge At Dc Flight — https://impconcerts.com/event/minnesota-forge-at-dc-flight/
+- Norcal Rumble At Dc Flight — https://impconcerts.com/event/norcal-rumble-at-dc-flight/
+- Omaha Supernovas At Dc Flight — https://impconcerts.com/event/omaha-supernovas-at-dc-flight/
+- Orlando Valkyries At Dc Flight — https://impconcerts.com/event/orlando-valkyries-at-dc-flight/
+- Orlando Valkyries At Dc Flight 2 — https://impconcerts.com/event/orlando-valkyries-at-dc-flight-2/
+- Vegas Thrill At Dc Flight — https://impconcerts.com/event/vegas-thrill-at-dc-flight/
+
+**Union Stage Presents**
+- 65 North Pickers — https://www.unionstagepresents.com/shows/65-north-pickers-27-jan
+- 80S Glam Slam Flashband Showcase — https://www.unionstagepresents.com/shows/80s-glam-slam-flashband-showcase-23-jan
+- A Bloodbath In Boston — https://www.unionstagepresents.com/shows/a-bloodbath-in-boston-24-jan
+- Amythyst Kiah — https://www.unionstagepresents.com/shows/amythyst-kiah-26-jan
+- Boy Golden — https://www.unionstagepresents.com/shows/boy-golden-26-jan
+- Broadway Rave A Musical Theater Dance Party — https://www.unionstagepresents.com/shows/broadway-rave-a-musical-theater-dance-party-29-jan
+- Bronwyn Keith Hynes — https://www.unionstagepresents.com/shows/bronwyn-keith-hynes-28-jan
+- Doc Meets World — https://www.unionstagepresents.com/shows/doc-meets-world-29-jan
+- Jesse Clegg Msaki — https://www.unionstagepresents.com/shows/jesse-clegg-msaki-28-jan
+- La Reezy Presents Skiddle Bandana Tour — https://www.unionstagepresents.com/shows/la-reezy-presents-skiddle-bandana-tour-25-jan
+- Luh Kel 2019 Tour — https://www.unionstagepresents.com/shows/luh-kel-2019-tour-28-jan
+- Never Easy I Still Care 2027 American Tour — https://www.unionstagepresents.com/shows/never-easy-i-still-care-2027-american-tour-29-jan
+- Premo Rice Another Night At The Chateau Live In Concert — https://www.unionstagepresents.com/shows/premo-rice-another-night-at-the-chateau-live-in-concert-29-jan
+- Puzzle — https://www.unionstagepresents.com/shows/puzzle-24-jan
+- Roamfest 2027 — https://www.unionstagepresents.com/shows/roamfest-2027-24-jan
+- Shakedown Citi — https://www.unionstagepresents.com/shows/shakedown-citi-27-jan
+- Songbird Halley Neal Sings Fleetwood Mac — https://www.unionstagepresents.com/shows/songbird-halley-neal-sings-fleetwood-mac-29-jan
+
+---
 ## 2026-12-18 — 8 new show(s)
 
 **Black Cat**
