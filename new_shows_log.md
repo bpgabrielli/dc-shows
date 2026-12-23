@@ -4,6 +4,13 @@ Each run prepends newly-detected shows here. Most recent at top.
 
 ---
 
+## 2026-12-23 — 2 new show(s)
+
+**Union Stage Presents**
+- Syd Olivia Talk S T Live — https://www.unionstagepresents.com/shows/syd-olivia-talk-s-t-live-30-jan
+- Tiedye Ky Kyle Sparkman — https://www.unionstagepresents.com/shows/tiedye-ky-kyle-sparkman-30-jan
+
+---
 ## 2026-12-21 — 30 new show(s)
 
 **IMP (9:30 Club / Anthem / Lincoln / Merriweather)**
