@@ -4,6 +4,12 @@ Each run prepends newly-detected shows here. Most recent at top.
 
 ---
 
+## 2026-12-25 — 1 new show(s)
+
+**Union Stage Presents**
+- Local Scene Showcase — https://www.unionstagepresents.com/shows/local-scene-showcase-30-jan
+
+---
 ## 2026-12-23 — 2 new show(s)
 
 **Union Stage Presents**
