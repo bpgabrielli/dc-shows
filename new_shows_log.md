@@ -4,6 +4,19 @@ Each run prepends newly-detected shows here. Most recent at top.
 
 ---
 
+## 2026-12-29 — 6 new show(s)
+
+**Union Stage Presents**
+- Dr Suri Benefit Show — https://www.unionstagepresents.com/shows/dr-suri-benefit-show-31-jan
+- Local Frequency With Nia Monae Pink Moni T P Bri Lizzy — https://www.unionstagepresents.com/shows/local-frequency-with-nia-monae-pink-moni-t-p-bri-lizzy-18-jan
+- Sade S Collective — https://www.unionstagepresents.com/shows/sade-s-collective-31-jan
+- Tyler Hilton — https://www.unionstagepresents.com/shows/tyler-hilton-31-jan
+
+**Songbyrd Music House**
+- Apes Of The State — https://songbyrddc.com/event/apes-of-the-state/
+- Kontra Collective Presents Kodie Shane — https://songbyrddc.com/event/kontra-collective-presents-kodie-shane/
+
+---
 ## 2026-12-25 — 1 new show(s)
 
 **Union Stage Presents**
