@@ -4,6 +4,12 @@ Each run prepends newly-detected shows here. Most recent at top.
 
 ---
 
+## 2026-12-30 — 1 new show(s)
+
+**Union Stage Presents**
+- Trey Magnifique If These Reeds Could Talk Tour — https://www.unionstagepresents.com/shows/trey-magnifique-if-these-reeds-could-talk-tour-02-feb
+
+---
 ## 2026-12-29 — 6 new show(s)
 
 **Union Stage Presents**
