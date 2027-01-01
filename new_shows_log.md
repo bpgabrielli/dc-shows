@@ -4,6 +4,19 @@ Each run prepends newly-detected shows here. Most recent at top.
 
 ---
 
+## 2027-01-01 — 8 new show(s)
+
+**Union Stage Presents**
+- Bruvvy — https://www.unionstagepresents.com/shows/bruvvy-04-feb
+- Concealer — https://www.unionstagepresents.com/shows/concealer-03-feb
+- Dead Letter Office A Tribute To R E M — https://www.unionstagepresents.com/shows/dead-letter-office-a-tribute-to-r-e-m-04-feb
+- Dogs Of Puerto Rico — https://www.unionstagepresents.com/shows/dogs-of-puerto-rico-05-feb
+- Double Header Ali Hazelwood Nikki Payne — https://www.unionstagepresents.com/shows/double-header-ali-hazelwood-nikki-payne-04-feb
+- Double Header Ali Hazelwood Nikki Payne 04 Feb 63979 — https://www.unionstagepresents.com/shows/double-header-ali-hazelwood-nikki-payne-04-feb-63979
+- Goldcoast Ent Presents Queen Naija Eric Bellinger — https://www.unionstagepresents.com/shows/goldcoast-ent-presents-queen-naija-eric-bellinger-05-feb
+- Humbalaya And Noah Pierre Band — https://www.unionstagepresents.com/shows/humbalaya-and-noah-pierre-band-05-feb
+
+---
 ## 2026-12-30 — 1 new show(s)
 
 **Union Stage Presents**
